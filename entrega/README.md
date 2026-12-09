@@ -13,10 +13,10 @@ Copie o bloco abaixo para `entrega/<SEU_RA>.md` e preencha:
 ```markdown
 # Entrega - Prova Final de Big Data
 
-- Nome: <seu nome completo>
-- RA: <seu RA>
-- Repositório: https://github.com/<seu-usuario>/<seu-fork>
-- Commit final: <hash completo do último commit da entrega>
+- Nome: <Renan Dias>
+- RA: <6325033>
+- Repositório: https://github.com/diazrenan/prova_bigdata_2sem_2026.git
+- Commit final: <d4f2b32a2e20f8cdd54750b34f24ac2370af0729>
 ```
 
 ## Passo a passo

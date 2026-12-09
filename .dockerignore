@@ -1,0 +1,18 @@
+# Ambiente virtual do Windows
+.venv/
+
+# Histórico Git
+.git/
+
+# Arquivos temporários Python e cache de testes
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Configurações locais dos editores
+.kiro/
+.cursor/
+
+# Arquivos CSV gerados durante os testes (preservando os dados de entrada da prova)
+*.csv
+!data/**/*.csv

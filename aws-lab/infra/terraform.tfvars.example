@@ -1,0 +1,5 @@
+# terraform.tfvars.example
+lab_role_arn        = "arn:aws:iam::123456789012:role/LabRole"
+bucket_name         = "mercadofacil-datalake-renan-2026"
+project_name        = "mercadofacil"
+glue_script_s3_path = "s3://mercadofacil-datalake-seu-nome-2026/scripts/etl_glue.py"
